@@ -18,7 +18,7 @@
           "type": "announcement",
           "settings": {
             "icon": "sale",
-            "text": "<strong>OFFRE : &nbsp;-40% sur tous les produits ! Code : DETOX40</strong>",
+            "text": "<strong>OFFRE BLACK FRIDAY : &nbsp;-20% sur tous les produits ! Code : BF20</strong>",
             "link": "",
             "hide_icon_mobile": true,
             "text_mobile": "",
