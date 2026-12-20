@@ -15,8 +15,8 @@
       "settings": {
         "image": "shopify://shop_images/Format_Banniere_-2.png",
         "image_mobile": "shopify://shop_images/Banniere_mobile-7.png",
-        "cta1_lien": "",
-        "cta2_lien": ""
+        "cta1_lien": "shopify://collections/produits-minceurs",
+        "cta2_lien": "shopify://collections/produits-minceurs"
       }
     },
     "image_with_text_overlay_ALrkJP": {
